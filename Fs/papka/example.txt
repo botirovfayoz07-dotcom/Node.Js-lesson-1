@@ -1,0 +1,1 @@
+Nodejs orqali yaratildiHello world yaratildi
